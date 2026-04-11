@@ -2,6 +2,8 @@ from diffusers import StableDiffusionPipeline, StableDiffusionImg2ImgPipeline
 import torch
 from PIL import Image
 
+device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+
 # Step 1: Base model (SD1.5)
 base_model_id = "runwayml/stable-diffusion-v1-5"
 #base_model_id = "stablediffusionapi/anything-v5"

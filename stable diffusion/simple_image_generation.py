@@ -1,6 +1,9 @@
 from diffusers import StableDiffusionPipeline, StableDiffusionXLPipeline
 import torch
 
+
+device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+print(device)
 # Choose one model and remaining comment out
 #model_id = "runwayml/stable-diffusion-v1-5"
 model_id = "emilianJR/epiCRealism"
